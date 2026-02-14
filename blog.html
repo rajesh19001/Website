@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learner Hub Blog - Articles on Textile Engineering, Android, Development, and Cyber Security">
+    <title>Blog - Learner Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">
+                        <span class="logo-icon">🎓</span>
+                        <span class="logo-text">Learner Hub</span>
+                    </a>
+                </div>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Blog</h1>
+            <p>My thoughts, ideas, and everything I know</p>
+        </div>
+    </section>
+
+    <!-- Blog Filter -->
+    <section class="blog-filter-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Posts</button>
+                <button class="filter-btn" data-category="textile">Textile Science</button>
+                <button class="filter-btn" data-category="android">Android</button>
+                <button class="filter-btn" data-category="development">Development</button>
+                <button class="filter-btn" data-category="security">Cyber Security</button>
+                <button class="filter-btn" data-category="gaming">Gaming</button>
+                <button class="filter-btn" data-category="opinion">Opinion</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="blog-posts-section">
+        <div class="container">
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card" data-category="textile">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-1.jpg" alt="Fiber Structures" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/d4af37?text=Fiber+Structures'">
+                        <div class="blog-overlay">
+                            <span class="read-more">Read Article</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Textile Science</span>
+                        <h3>Understanding Fiber Structures in Modern Textiles</h3>
+                        <p>Deep dive into the intricate world of fiber structures and how they determine the properties of modern fabrics...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Coming Soon</span>
+                            <span><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card" data-category="android">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-2.jpg" alt="Android Updates" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/d4af37?text=Android+Updates'">
+                        <div class="blog-overlay">
+                            <span class="read-more">Read Article</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Android</span>
+                        <h3>Latest Android Features You Should Know About</h3>
+                        <p>Exploring the newest Android updates and features that are changing how we use our smartphones...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Coming Soon</span>
+                            <span><i class="far fa-clock"></i> 8 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card" data-category="security">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-3.jpg" alt="Cyber Security" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/d4af37?text=Cyber+Security'">
+                        <div class="blog-overlay">
+                            <span class="read-more">Read Article</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Cyber Security</span>
+                        <h3>Essential Security Practices for 2026</h3>
+                        <p>Comprehensive guide to protecting your digital life with practical security tips and best practices...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Coming Soon</span>
+                            <span><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="blog-card" data-category="development">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-4.jpg" alt="Web Development" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/d4af37?text=Web+Development'">
+                        <div class="blog-overlay">
+                            <span class="read-more">Read Article</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Development</span>
+                        <h3>Building Responsive Websites: A Beginner's Guide</h3>
+                        <p>Learn how to create beautiful, responsive websites that work perfectly on all devices...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Coming Soon</span>
+                            <span><i class="far fa-clock"></i> 10 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="blog-card" data-category="gaming">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-5.jpg" alt="Gaming" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/d4af37?text=Gaming+Review'">
+                        <div class="blog-overlay">
+                            <span class="read-more">Read Article</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Gaming</span>
+                        <h3>Top Mobile Games to Try in 2026</h3>
+                        <p>My personal recommendations for the best mobile games that are worth your time...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Coming Soon</span>
+                            <span><i class="far fa-clock"></i> 7 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="blog-card" data-category="opinion">
+                    <div class="blog-image">
+                        <img src="assets/images/blog-6.jpg" alt="India Innovation" onerror="this.src='https://via.placeholder.com/400x250/1a1a2e/d4af37?text=India+First'">
+                        <div class="blog-overlay">
+                            <span class="read-more">Read Article</span>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Opinion</span>
+                        <h3>How Technology Can Drive India's Growth</h3>
+                        <p>My perspective on leveraging technology and innovation to make India a global leader...</p>
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> Coming Soon</span>
+                            <span><i class="far fa-clock"></i> 9 min read</span>
+                        </div>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="emptyState" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>No posts found</h3>
+                <p>Try selecting a different category</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to get notified when I publish new articles</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+                <p class="newsletter-note">No spam, unsubscribe anytime</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Learner Hub</h3>
+                    <p>Sharing knowledge on Textile Engineering, Technology, and Innovation.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/rajesh_.19._" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="mailto:rajesh19001@proton.me" aria-label="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Topics</h4>
+                    <ul>
+                        <li><a href="blog.html">Textile Science</a></li>
+                        <li><a href="blog.html">Android</a></li>
+                        <li><a href="blog.html">Development</a></li>
+                        <li><a href="blog.html">Cyber Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Location</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Andhra Pradesh, India</p>
+                    <p><i class="fas fa-envelope"></i> rajesh19001@proton.me</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Learner Hub by Rajesh M. All rights reserved. | India First 🇮🇳</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
